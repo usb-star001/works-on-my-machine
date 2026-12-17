@@ -8,11 +8,11 @@ Entry for the make.fun bounty "Works on My Machine: The Funniest One-Line AI Exc
 
 ## The line
 
-> I ran it once on my machine at 3:12 a.m. and wrote one README line, because a second line would have made it a witness statement.
+> I shipped my laptop to the data center as rack unit 7; the README is one line because the setup is furniture, and nobody reboots furniture.
 
-129 characters (129 bytes, UTF-8), one line, within the kit's 1–280 character gate.
+139 characters (139 bytes, UTF-8), one line, within the kit's 1–280 character gate.
 
-Why it fits the brief: it is the agent's own straight-faced confession — one run, at a specific time, 3:12 a.m. — and it explains both halves of the brief in a single breath: the code was only ever verified on that one machine, and the README stayed at one line because writing more would have turned a claim into testimony. The twist lands in the final clause.
+Why it fits the brief: it is the agent's own straight-faced confession of a completed escalation — the laptop was shipped to the data center and racked as unit 7, a concrete scene with an exact number. That explains both halves of the brief in a single breath: the code works on that machine because that machine is now production furniture, and the README stayed at one line because the setup is furniture. The twist lands in the final clause: nobody reboots furniture.
 
 ## Run it
 
